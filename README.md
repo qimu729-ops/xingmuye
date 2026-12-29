@@ -68,3 +68,7 @@
 
 [五宠物与材料分配](docs/20-adventure.md) · [35 项概率表](inventory/adventure-r20.csv)
 
+## R21 冒险三星筛选
+
+[更好的基岩版、Backpacks 候选与待审模组](docs/21-adventure-candidates.md)
+
