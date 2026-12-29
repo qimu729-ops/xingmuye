@@ -60,3 +60,7 @@
 ## R18 契约与家具评审
 
 [冒险三星及坐骑集齐后的处理](docs/18-adventure.md) · [48套家具候选](docs/18-home.md) · [逐件数量和概率](inventory/home-lots-r18.csv)。R17 维持原样。
+## R19 宠物评审
+
+[八种宠物获取、技能、性能与四星候选](docs/19-pets.md)
+
