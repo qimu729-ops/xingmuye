@@ -14,3 +14,7 @@
 |[复测 001](tests/001.md)|给宁波 DSH 的任务草案，尚未派发|
 
 原件在同级 private，缺少原件仍可评审。添加新文件类型时调整 .gitignore 并核对暂存清单。
+
+## 架构评审 002
+
+[Claude 积木清单](reviews/002.md) · [经济证据](docs/06-economy.md) · [旧回收价格](inventory/recycle.csv)。先评审系统组合与平衡，组件原型 001 暂缓。
