@@ -32,3 +32,7 @@
 ## R11 武器与模组审查
 
 [角色与武器](docs/10-anime.md) · [武器 ID 和伤害参数](inventory/anime-weapons.csv) · [基岩重构代码审查](docs/11-br-code.md)
+
+## R12 讨论稿
+
+[单角色、坐骑祈愿、材料来源和插件辨识](docs/12-mount-wish.md)。四角方案留作历史对照。
