@@ -18,3 +18,9 @@
 ## 架构评审 002
 
 [Claude 积木清单](reviews/002.md) · [经济证据](docs/06-economy.md) · [旧回收价格](inventory/recycle.csv)。先评审系统组合与平衡，组件原型 001 暂缓。
+
+## 当前方向
+
+[二周目等级复核与三周目角色成长](docs/07-level-review.md) · 以 R08 为准，早期评审保留作参考。
+
+[四角色设计与菜单核查](docs/08-four-roles.md) · [每日随机委托逐项初筛](inventory/daily-review.csv) · 以 R09 为准。
