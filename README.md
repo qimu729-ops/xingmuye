@@ -64,3 +64,7 @@
 
 [八种宠物获取、技能、性能与四星候选](docs/19-pets.md)
 
+## R20 冒险祈愿评审
+
+[五宠物与材料分配](docs/20-adventure.md) · [35 项概率表](inventory/adventure-r20.csv)
+
