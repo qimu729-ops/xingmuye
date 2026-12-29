@@ -24,3 +24,7 @@
 [二周目等级复核与三周目角色成长](docs/07-level-review.md) · 以 R08 为准，早期评审保留作参考。
 
 [四角色设计与菜单核查](docs/08-four-roles.md) · [每日随机委托逐项初筛](inventory/daily-review.csv) · 以 R09 为准。
+
+## 最新范围 R10
+
+[模组接入、进服优化与委托](docs/09-modules.md) · [四角逐级经验](inventory/role-xp.csv)。R10 替代 R09 的被动开关和空中限制。
