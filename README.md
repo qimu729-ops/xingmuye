@@ -56,3 +56,7 @@
 ## R17 祈愿清单
 
 [三个主题池与共用五星的物品、数量和概率](docs/17-wishes.md)。拖拉机归入田园四星。
+
+## R18 契约与家具评审
+
+[冒险三星及坐骑集齐后的处理](docs/18-adventure.md) · [48套家具候选](docs/18-home.md) · [逐件数量和概率](inventory/home-lots-r18.csv)。R17 维持原样。
