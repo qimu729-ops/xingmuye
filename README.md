@@ -52,3 +52,7 @@
 ## R16 农机与家园祈愿
 
 [配方、负载及奖励分级](docs/16-machines-home.md) · [家具套装数量与 ID](inventory/home-lots.csv) · [房屋注册表与费用](inventory/home-builds.csv)
+
+## R17 祈愿清单
+
+[三个主题池与共用五星的物品、数量和概率](docs/17-wishes.md)。拖拉机归入田园四星。
