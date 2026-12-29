@@ -44,3 +44,7 @@
 ## R14 祈愿概率
 
 [二周目存档与三周目祈愿平衡提案](docs/14-wish.md) · [离线复算脚本](src/analysis/wish-replay.js)。确认一钻一抽，概率仍为提案。
+
+## R15 田园池与共享保底
+
+[全模组奖励与分池提案](docs/15-pools.md) · [95项种植奖励权重表](inventory/farm-wish.csv)
