@@ -48,3 +48,7 @@
 ## R15 田园池与共享保底
 
 [全模组奖励与分池提案](docs/15-pools.md) · [95项种植奖励权重表](inventory/farm-wish.csv)
+
+## R16 农机与家园祈愿
+
+[配方、负载及奖励分级](docs/16-machines-home.md) · [家具套装数量与 ID](inventory/home-lots.csv) · [房屋注册表与费用](inventory/home-builds.csv)
