@@ -76,3 +76,6 @@
 
 [饮酒作乐、末地乐事、下界乐事的冒险补给评审](docs/22-delights.md)
 
+## R23 三周目核心测试版
+
+[构建、运行、核账与未接通功能](docs/23-core.md) · [源码](src/season3/) · [测试](src/season3/test.js)
