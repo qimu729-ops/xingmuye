@@ -28,3 +28,7 @@
 ## 最新范围 R10
 
 [模组接入、进服优化与委托](docs/09-modules.md) · [四角逐级经验](inventory/role-xp.csv)。R10 替代 R09 的被动开关和空中限制。
+
+## R11 武器与模组审查
+
+[角色与武器](docs/10-anime.md) · [武器 ID 和伤害参数](inventory/anime-weapons.csv) · [基岩重构代码审查](docs/11-br-code.md)

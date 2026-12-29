@@ -1,0 +1,60 @@
+﻿武器,阶,物品ID,可继续升级,普攻参数,技能参数,究极技参数,特殊事件,原始来源,建议入池
+以太焰刃,1,kubo_aj:weapon.blade_of_sanguine,是,7,,30,,施法台,候选待测
+以太焰刃,2,kubo_aj:weapon.blade_of_sanguine_2,是,10,,30,,施法台,否
+以太焰刃,3,kubo_aj:weapon.blade_of_sanguine_3,是,10,,50,,施法台,否
+以太焰刃,4,kubo_aj:weapon.blade_of_sanguine_4,是,14,,50,,施法台,否
+以太焰刃,5,kubo_aj:weapon.blade_of_sanguine_5,否,14,,80,,施法台,否
+克拉文斯托克,-,kubo_aj:weapon.cravendstoc,否,9,,20,,宠物,否
+召唤之书,1,kubo_aj:weapon.summoner_book,是,5,.5,,,施法台,候选待测
+召唤之书,2,kubo_aj:weapon.summoner_book_2,是,7,1,,kubo_aj:level_2,施法台,否
+召唤之书,3,kubo_aj:weapon.summoner_book_3,是,7,1,,kubo_aj:level_2,施法台,否
+召唤之书,4,kubo_aj:weapon.summoner_book_4,是,9,1.5,,kubo_aj:level_2,施法台,否
+召唤之书,5,kubo_aj:weapon.summoner_book_5,否,9,1.5,,kubo_aj:level_3,施法台,否
+封印苦无,1,kubo_aj:weapon.sealed_kunai,是,9,,15,kubo_aj:level_1,Boss,否
+封印苦无,2,kubo_aj:weapon.sealed_kunai_2,是,13,,15,kubo_aj:level_2,Boss,否
+封印苦无,3,kubo_aj:weapon.sealed_kunai_3,是,13,,25,kubo_aj:level_2,Boss,否
+封印苦无,4,kubo_aj:weapon.sealed_kunai_4,是,17,,25,kubo_aj:level_3,Boss,否
+封印苦无,5,kubo_aj:weapon.sealed_kunai_5,否,17,,40,kubo_aj:level_3,Boss,否
+幻影卡牌,1,kubo_aj:weapon.phantasm_card,是,4,,5,,施法台,候选待测
+幻影卡牌,2,kubo_aj:weapon.phantasm_card_2,是,6,,5,,施法台,否
+幻影卡牌,3,kubo_aj:weapon.phantasm_card_3,是,6,,7,,施法台,否
+幻影卡牌,4,kubo_aj:weapon.phantasm_card_4,是,8,,5,,施法台,否
+幻影卡牌,5,kubo_aj:weapon.phantasm_card_5,否,8,,9,,施法台,否
+探寻者之眼,1,kubo_aj:weapon.unseeker_eye,是,8,,100,,Boss,否
+探寻者之眼,2,kubo_aj:weapon.unseeker_eye_2,是,12,,100,,Boss,否
+探寻者之眼,3,kubo_aj:weapon.unseeker_eye_3,是,12,,150,,Boss,否
+探寻者之眼,4,kubo_aj:weapon.unseeker_eye_4,是,16,,150,,Boss,否
+探寻者之眼,5,kubo_aj:weapon.unseeker_eye_5,否,16,,200,,Boss,否
+斯莱德·武器形态,-,kubo_aj:weapon.slade,否,9,,20,,宠物,否
+永恒感知,1,kubo_aj:weapon.eternal_sense,是,4,,8,,施法台,候选待测
+永恒感知,2,kubo_aj:weapon.eternal_sense_2,是,6,,8,,施法台,否
+永恒感知,3,kubo_aj:weapon.eternal_sense_3,是,6,,10,,施法台,否
+永恒感知,4,kubo_aj:weapon.eternal_sense_4,是,8,,10,,施法台,否
+永恒感知,5,kubo_aj:weapon.eternal_sense_5,否,8,,14,,施法台,否
+流溢太刀,-,kubo_aj:weapon.katana_of_emanation,否,,,,,临时副手,否
+狂战护手,1,kubo_aj:weapon.berserk_gauntlet,是,7,14,30,,施法台,候选待测
+狂战护手,2,kubo_aj:weapon.berserk_gauntlet_2,是,9,16,30,,施法台,否
+狂战护手,3,kubo_aj:weapon.berserk_gauntlet_3,是,9,16,50,,施法台,否
+狂战护手,4,kubo_aj:weapon.berserk_gauntlet_4,是,12,20,50,,施法台,否
+狂战护手,5,kubo_aj:weapon.berserk_gauntlet_5,否,12,20,70,,施法台,否
+终末门槛,-,kubo_aj:weapon.endthreshold,否,9,,20,,宠物,否
+终焉太刀,1,kubo_aj:weapon.katana_of_finality,是,8,6,12,,施法台,候选待测
+终焉太刀,2,kubo_aj:weapon.katana_of_finality_2,是,10,8,12,,施法台,否
+终焉太刀,3,kubo_aj:weapon.katana_of_finality_3,是,10,8,24,,施法台,否
+终焉太刀,4,kubo_aj:weapon.katana_of_finality_4,是,12,10,24,,施法台,否
+终焉太刀,5,kubo_aj:weapon.katana_of_finality_5,否,12,10,36,,施法台,否
+造物之剑,1,kubo_aj:weapon.sword_of_creation,是,7,,镰刀 75,,Boss,否
+造物之剑,2,kubo_aj:weapon.sword_of_creation_2,是,14,,镰刀 75,,Boss,否
+造物之剑,3,kubo_aj:weapon.sword_of_creation_3,是,14,,镰刀 120,,Boss,否
+造物之剑,4,kubo_aj:weapon.sword_of_creation_4,是,18,,镰刀 120,,Boss,否
+造物之剑,5,kubo_aj:weapon.sword_of_creation_5,否,18,,镰刀 180,,Boss,否
+附身双刃,1,kubo_aj:weapon.possessed_blades,是,6,4,100,,Boss,否
+附身双刃,2,kubo_aj:weapon.possessed_blades_2,是,10,7,100,,Boss,否
+附身双刃,3,kubo_aj:weapon.possessed_blades_3,是,10,7,180,,Boss,否
+附身双刃,4,kubo_aj:weapon.possessed_blades_4,是,13,9,180,,Boss,否
+附身双刃,5,kubo_aj:weapon.possessed_blades_5,否,13,9,250,,Boss,否
+降临者之笔,1,kubo_aj:weapon.descender_brush,是,7,1,35,,施法台,候选待测
+降临者之笔,2,kubo_aj:weapon.descender_brush_2,是,9,1.5,35,,施法台,否
+降临者之笔,3,kubo_aj:weapon.descender_brush_3,是,9,1.5,50,,施法台,否
+降临者之笔,4,kubo_aj:weapon.descender_brush_4,是,12,2,50,,施法台,否
+降临者之笔,5,kubo_aj:weapon.descender_brush_5,否,12,2,80,,施法台,否
