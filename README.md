@@ -72,3 +72,7 @@
 
 [更好的基岩版、Backpacks 候选与待审模组](docs/21-adventure-candidates.md)
 
+## R22 乐事附属包
+
+[饮酒作乐、末地乐事、下界乐事的冒险补给评审](docs/22-delights.md)
+
