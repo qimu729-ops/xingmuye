@@ -97,7 +97,7 @@ test("模拟 LSE 菜单：拆堆扣钻、满包留存、重登、金币刷新与
     regPlayerCmd:(k,desc,fn)=>commands[k]=fn,newItem:(type,count)=>({type,count,maxStackSize:64}),
     newSimpleForm:()=>({entries:[],setTitle(){},setContent(){},addButton(t){this.entries.push(t)}})
   }};
-  const script=fs.readFileSync(path.join(__dirname,"../../../test-pack/XingMuYeS3.js"),"utf8");
+  const script=fs.readFileSync(path.join(__dirname,"../../deploy/plugins/XingMuYeS3/XingMuYeS3.js"),"utf8");
   vm.runInNewContext("Math.random=()=>0.8;"+script,ctx);
   function click(part){const i=buttons.findIndex(x=>x.includes(part));assert.ok(i>=0,buttons.join());callback(p,i)}
   const saved=()=>JSON.parse(data.get(p.xuid)).state;

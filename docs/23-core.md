@@ -4,8 +4,8 @@
 
 ## 交给大肥鱼的测试说明
 
-1. 在 collab 根目录用 Node 运行 `node src/season3/build.js`，再运行 `node --test src/season3/test.js`。生成单文件 ../test-pack/XingMuYeS3.js。构建依赖 inventory/farm-wish.csv 与 home-lots-r18.csv。运行时不需要 Node。参数在 [rules.js](../src/season3/rules.js)，奖表在 [catalog.js](../src/season3/catalog.js)。调整后重新构建。
-2. 在空白测试世界沿用二周目的 LeviLamina、LegacyScriptEngine JS 环境与 LegacyMoney。单文件交给对应 JS 加载器，勿同时加载旧 LevelExp、LvFlys、LuckyPray、IKDailyOrder。关闭重复发奖、经验、生命和飞行逻辑。检查死亡不掉落游戏规则。先确认 KVDatabase、玩家表单、money、物品 API 和事件能注册。请记录 BDS、LL、脚本引擎和经济插件版本与报错。切勿使用正式服存档试验。
+1. 在 collab 根目录用 Node 运行 `node src/season3/build.js`，再运行 `node --test src/season3/test.js`。生成 deploy/plugins/XingMuYeS3 下的入口和 manifest.json，首次启动按 [R24](24-ningbo.md) 操作。构建依赖 inventory/farm-wish.csv 与 home-lots-r18.csv。运行时不需要 Node。参数在 [rules.js](../src/season3/rules.js)，奖表在 [catalog.js](../src/season3/catalog.js)。调整后重新构建。
+2. 在空白测试世界沿用二周目的 LeviLamina、LegacyScriptEngine JS 环境与 LegacyMoney。完整插件目录交给 QuickJS 加载器，勿同时加载旧 LevelExp、LvFlys、LuckyPray、IKDailyOrder。关闭重复发奖、经验、生命和飞行逻辑。检查死亡不掉落游戏规则。先确认 KVDatabase、玩家表单、money、物品 API 和事件能注册。请记录 BDS、LL、脚本引擎和经济插件版本与报错。切勿使用正式服存档试验。
 3. OP 在主城 NPC 位置执行 `/xmyanchor`，NPC 对话按钮运行 `tag @initiator add xmy_s3_bonus`。默认半径 5，同维度，生存玩家。脚本每秒移除一次性标记并核验距离，一次领最早的一天。其他插件不得发放该标记。玩家入口 `/xmy`，无进服弹窗。
 4. 检查三池全部实际物品及数量，尤其拖拉机生成蛋、武器阶级、家具方块物品。280 个不同物品标识已与本地定义静态对照，生成蛋按实体 ID 推导，未证明能 newItem 或保留模组初始化数据。测试版本使用 R21/R22 条件候选，包含独立 Backpacks、符文与愤怒药水，尚未改造原药水或酒桶脚本。缺模组时先移出对应奖项并重调权重，禁止带残缺依赖上线。缺物品会卡在奖励箱，抽取阶段不会主动检查服务端注册表。
 5. 核对 19→20、突破后跨级、69→70、89→90，原版经验球、刷怪塔、重登、死亡后血量和飞行。采集延迟 100 毫秒要求方块为空并尝试过滤精准采集，未识别反复放挖或所有重力方块。检查多插件经验加成、领地拒绝与模组装备。每秒批量写入经验和任务，异常停服可能丢失最近一批未写入事件。
@@ -22,4 +22,4 @@
 
 ## 本地回归
 
-[测试文件](../src/season3/test.js) 使用 Node 24.22.3。11 项通过，含 3 万抽循环、首选/定轨、动态去重、等级、跨日、防重复、模拟故障冻结与模拟菜单。未测真实 BDS 和客户端，未推送 GitHub，未部署。
+[测试文件](../src/season3/test.js) 使用 Node 24.22.3。11 项通过，含 3 万抽循环、首选/定轨、动态去重、等级、跨日、防重复、模拟故障冻结与模拟菜单。未测真实 BDS 和客户端，未部署。

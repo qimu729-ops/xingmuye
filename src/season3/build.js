@@ -10,9 +10,13 @@ const base=["rules","catalog","core","store"].map(k=>read(path.join(__dirname,k+
 const api=vm.runInNewContext(base+";({rules,pools,engine,store})");
 module.exports=api;
 if(require.main===module){
-  const dir=path.resolve(process.argv[2]||path.join(__dirname,"../../../test-pack"));
+  const dir=path.resolve(process.argv[2]||path.join(__dirname,"../../deploy/plugins/XingMuYeS3"));
   const plugin="(function(){\n'use strict';\n"+base+read(path.join(__dirname,"server.js"))+"\n})();\n";
   new vm.Script(plugin);fs.mkdirSync(dir,{recursive:true});
   fs.writeFileSync(path.join(dir,"XingMuYeS3.js"),plugin);
+  const manifest={name:"XingMuYeS3",entry:"XingMuYeS3.js",type:"lse-quickjs",version:"0.1.0",
+    description:"星沐野三周目隔离测试",author:"Astra",
+    dependencies:[{name:"legacy-script-engine-quickjs"},{name:"LegacyMoney"}]};
+  fs.writeFileSync(path.join(dir,"manifest.json"),JSON.stringify(manifest,null,2)+"\n");
   console.log("Built",dir);
 }

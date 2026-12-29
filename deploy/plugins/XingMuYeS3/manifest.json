@@ -1,0 +1,16 @@
+{
+  "name": "XingMuYeS3",
+  "entry": "XingMuYeS3.js",
+  "type": "lse-quickjs",
+  "version": "0.1.0",
+  "description": "星沐野三周目隔离测试",
+  "author": "Astra",
+  "dependencies": [
+    {
+      "name": "legacy-script-engine-quickjs"
+    },
+    {
+      "name": "LegacyMoney"
+    }
+  ]
+}
