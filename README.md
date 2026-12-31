@@ -1,6 +1,6 @@
 # 星沐野三周目 · 协作仓库
 
-当前任务见 [R35 游戏内聊天与主动社交](docs/35-chat.md) 和 [R33–R34 审核意见](reviews/R33-R34-Astra.md)。交接沿用 [R33](docs/33-handoff.md)，社交规则以 R35 为准。[R24 首轮部署](docs/24-ningbo.md) 和仓库插件目录保留作历史基线。
+当前任务见 [R37 精简 LRCA 可行性评估](docs/37-lrca.md)。此前任务见 [R35 游戏内聊天与主动社交](docs/35-chat.md) 和 [R33–R34 审核意见](reviews/R33-R34-Astra.md)。交接沿用 [R33](docs/33-handoff.md)，社交规则以 R35 为准。[R24 首轮部署](docs/24-ningbo.md) 和仓库插件目录保留作历史基线。
 
 |入口|用途|
 |---|---|
