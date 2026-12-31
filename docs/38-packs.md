@@ -1,5 +1,7 @@
 # R38  Classic UI 与农夫乐事附属清单
 
+**追加 M10 家具简中**　见 [R38B](38b-furniture.md)。若尚未部署，可一并准备并共用维护窗口。若 R38 已经应用，仅做 M10，不重复执行旧工具。
+
 本轮与 R37 独立，限宁波三周目测试服。沿用 R33 的备份、恢复和脱敏方式。勿覆盖 M01–M06，M07 不变。不改 QQ、GME、认证、插件或其他模组。
 
 1. 先只读核对当前世界、两份世界包清单、实际 manifest 和启动日志。R36-02 的 10 项 Pack Stack 全部来自 behavior_packs。分别报告服务端 BP、世界 RP、实际下发和客户端显示的证据。检查已有 RP 是否也定义 ui/server_form.json，或有与 Classic UI 同 UUID 的其他包。冲突先评估，不覆盖。单列 farmersdelight:rotation 未注册警告，暂不改。
