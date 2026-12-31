@@ -1,0 +1,55 @@
+name: XMY R39 B1
+on:
+  push:
+    branches: [astra/r39-b1]
+    paths: ['src/r39/**', '.github/workflows/r39.yml']
+permissions:
+  contents: read
+concurrency:
+  group: r39-b1
+  cancel-in-progress: true
+jobs:
+  compile:
+    runs-on: windows-2025
+    timeout-minutes: 65
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+          sparse-checkout: src/r39
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          repository: GroupMountain/GMLIB-LegacyRemoteCallApi
+          ref: 4fa22e0cb324763a7cf2f559537785d885e0b141
+          path: lrca
+          persist-credentials: false
+      - name: Prepare B1
+        run: |
+          python src/r39/prepare.py lrca
+          if ($LASTEXITCODE) { exit 1 }
+          node --check lrca/lib/GMLIB_API-JS.js
+      - uses: xmake-io/github-action-setup-xmake@3a1a5dddfc7fa625d9a698738334bf55655a861a
+      - uses: ZhongRuoyu/setup-llvm@eea6238baf53d41c1615923680d7a738da584318
+        with:
+          llvm-version: 22
+      - uses: actions/cache@caa296126883cff596d87d8935842f9db880ef25
+        with:
+          path: ~/AppData/Local/.xmake/packages
+          key: r39-windows-ll266014-v1
+      - name: Resolve SDKs
+        working-directory: lrca
+        run: |
+          clang-cl --version
+          xmake repo -u
+          xmake f -a x64 -m release -p windows -v -y
+      - name: Build
+        working-directory: lrca
+        run: xmake -w -v -y -j 3
+      - name: Verify PE imports
+        working-directory: lrca
+        run: |
+          $dll = Get-Item bin/GMLIB-LegacyRemoteCallApi/GMLIB-LegacyRemoteCallApi.dll -ErrorAction Stop
+          $imports = llvm-readobj --coff-imports $dll.FullName
+          if ($LASTEXITCODE -or !($imports -match 'GMLIB\.dll') -or ($imports -match 'ModAPI\.dll')) { throw 'Unexpected import table' }
+          $imports | Select-String 'Name: .*\.dll'
+          Get-FileHash $dll
