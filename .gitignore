@@ -7,6 +7,8 @@
 !/inventory/*.csv
 !/reviews/
 !/reviews/*.md
+!/reviews/R36-02-logs/
+!/reviews/R36-02-logs/*.txt
 !/tests/
 !/tests/*.md
 !/tools/

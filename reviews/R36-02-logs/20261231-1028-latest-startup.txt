@@ -1,0 +1,393 @@
+[2026-12-31 10:28:41.625 IFO][LeviLamina]                                                                       
+[2026-12-31 10:28:41.625 IFO][LeviLamina]          _               _ _                    _                     
+[2026-12-31 10:28:41.625 IFO][LeviLamina]         | |    _____   _(_) |    __ _ _ __ ___ (_)_ __   __ _         
+[2026-12-31 10:28:41.625 IFO][LeviLamina]         | |   / _ \ \ / / | |   / _` | '_ ` _ \| | '_ \ / _` |        
+[2026-12-31 10:28:41.625 IFO][LeviLamina]         | |__|  __/\ V /| | |__| (_| | | | | | | | | | | (_| |        
+[2026-12-31 10:28:41.625 IFO][LeviLamina]         |_____\___| \_/ |_|_____\__,_|_| |_| |_|_|_| |_|\__,_|        
+[2026-12-31 10:28:41.625 IFO][LeviLamina]                                                                       
+[2026-12-31 10:28:41.625 IFO][LeviLamina]         ------------   Light-Weight Mod Loader   -------------        
+[2026-12-31 10:28:41.625 IFO][LeviLamina]                                                                       
+[2026-12-31 10:28:41.625 IFO][LeviLamina]                                                                       
+[2026-12-31 10:28:41.625 IFO][LeviLamina] LeviLamina is a free software licensed under LGPLv3
+[2026-12-31 10:28:41.625 IFO][LeviLamina] Help us translate & improve text -> https://crowdin.com/project/levilamina
+[2026-12-31 10:28:41.626 IFO][LeviLamina] Loading mods...
+[2026-12-31 10:28:41.628 IFO][LeviLamina] Loading FastMiner v0.21.1
+[2026-12-31 10:28:41.636 IFO][LeviLamina] FastMiner loaded
+[2026-12-31 10:28:41.636 IFO][LeviLamina] Loading GMLIB v26.60.0+0c3a3c1
+10:28:41.672 IFO [GMLIB]                                                                          
+10:28:41.674 IFO [GMLIB]          ________  _____ ______   ___       ___  ________                
+10:28:41.675 IFO [GMLIB]         |\   ____\|\   _ \  _   \|\  \     |\  \|\   __  \               
+10:28:41.675 IFO [GMLIB]         \ \  \___|\ \  \\\__\ \  \ \  \    \ \  \ \  \|\ /_              
+10:28:41.675 IFO [GMLIB]          \ \  \  __\ \  \\|__| \  \ \  \    \ \  \ \   __  \             
+10:28:41.675 IFO [GMLIB]           \ \  \|\  \ \  \    \ \  \ \  \____\ \  \ \  \|\  \            
+10:28:41.675 IFO [GMLIB]            \ \_______\ \__\    \ \__\ \_______\ \__\ \_______\           
+10:28:41.675 IFO [GMLIB]             \|_______|\|__|     \|__|\|_______|\|__|\|_______|           
+10:28:41.675 IFO [GMLIB]                                                                          
+10:28:41.676 IFO [GMLIB]            ------------  Group Mountain Library  ------------            
+10:28:41.676 IFO [GMLIB]                                                                          
+10:28:41.676 IFO [GMLIB] Loaded Version: LeviLamina-26.60.14 with GMLIB-26.60.0+0c3a3c1
+10:28:41.676 IFO [GMLIB] GMLIB is a free library for LeviLamina
+10:28:41.676 IFO [GMLIB] Author: GroupMountain
+10:28:41.676 IFO [GMLIB] Repository: https://github.com/GroupMountain/GMLIB-Release
+[2026-12-31 10:28:41.676 IFO][LeviLamina] GMLIB loaded
+[2026-12-31 10:28:41.676 IFO][LeviLamina] Loading LegacyMoney v0.23.0
+[2026-12-31 10:28:41.678 IFO][LeviLamina] LegacyMoney loaded
+[2026-12-31 10:28:41.678 IFO][LeviLamina] Loading LegacyRemoteCall v0.23.0
+[2026-12-31 10:28:41.678 IFO][LeviLamina] LegacyRemoteCall loaded
+[2026-12-31 10:28:41.678 IFO][LeviLamina] Loading LK-Stats v0.13.1+6b49182.20261125T065121Z
+[2026-12-31 10:28:41.689 IFO][LK-Stats]                                                                          
+[2026-12-31 10:28:41.689 IFO][LK-Stats]      ██╗     ██╗  ██╗     ███████╗████████╗ █████╗ ████████╗███████╗     
+[2026-12-31 10:28:41.689 IFO][LK-Stats]      ██║     ██║ ██╔╝     ██╔════╝╚══██╔══╝██╔══██╗╚══██╔══╝██╔════╝     
+[2026-12-31 10:28:41.689 IFO][LK-Stats]      ██║     █████╔╝█████╗███████╗   ██║   ███████║   ██║   ███████╗     
+[2026-12-31 10:28:41.689 IFO][LK-Stats]      ██║     ██╔═██╗╚════╝╚════██║   ██║   ██╔══██║   ██║   ╚════██║     
+[2026-12-31 10:28:41.689 IFO][LK-Stats]      ███████╗██║  ██╗     ███████║   ██║   ██║  ██║   ██║   ███████║     
+[2026-12-31 10:28:41.689 IFO][LK-Stats]      ╚══════╝╚═╝  ╚═╝     ╚══════╝   ╚═╝   ╚═╝  ╚═╝   ╚═╝   ╚══════╝     
+[2026-12-31 10:28:41.689 IFO][LK-Stats]                                                                          
+[2026-12-31 10:28:41.689 IFO][LK-Stats] Repository: https://github.com/Shulker-Studio/Stats
+[2026-12-31 10:28:41.689 IFO][LeviLamina] LK-Stats loaded
+[2026-12-31 10:28:41.689 IFO][LeviLamina] Loading LeviOptimize v0.18.0
+[2026-12-31 10:28:41.695 IFO][LeviLamina] LeviOptimize loaded
+[2026-12-31 10:28:41.695 IFO][LeviLamina] Loading ModAPI v26.51.0+7072081
+[2026-12-31 10:28:41.698 FTL][LeviLamina] Couldn't find: virtual void Item::initServer(struct SharedTypes::v1_26_30::ItemDocument &&, class SemVersion const &, class Experiments const &, class std::optional<struct LegacyEventItemComponentData>)
+[2026-12-31 10:28:41.698 FTL][LeviLamina] In module: ModAPI
+[2026-12-31 10:28:41.700 FTL][LeviLamina] Couldn't find: virtual void Item::executeEvent(class ItemStackBase &, class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, class RenderParams &) const
+[2026-12-31 10:28:41.700 FTL][LeviLamina] In module: ModAPI
+[2026-12-31 10:28:41.720 FTL][LeviLamina] Couldn't find: virtual void Item::initClient(struct SharedTypes::v1_26_30::ItemDocument &&, class SemVersion const &, class Experiments const &, class std::optional<struct ItemIconInfo> (__cdecl *)(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char>> const &, int))
+[2026-12-31 10:28:41.720 FTL][LeviLamina] In module: ModAPI
+[2026-12-31 10:28:41.722 FTL][LeviLamina] Couldn't find: virtual bool Item::calculatePlacePos(class ItemStackBase &, class Actor &, unsigned char &, class BlockPos &) const
+[2026-12-31 10:28:41.722 FTL][LeviLamina] In module: ModAPI
+[2026-12-31 10:28:41.723 FTL][LeviLamina] Couldn't find: virtual bool Item::_calculatePlacePos(class ItemStackBase &, class Actor &, unsigned char &, class BlockPos &) const
+[2026-12-31 10:28:41.723 FTL][LeviLamina] In module: ModAPI
+[2026-12-31 10:28:41.724 FTL][LeviLamina] Couldn't find: void ItemDescriptor::operator=(class ItemDescriptor const &)
+[2026-12-31 10:28:41.724 FTL][LeviLamina] In module: ModAPI
+[2026-12-31 10:28:41.724 FTL][LeviLamina] Couldn't find: ItemStackBase::ItemStackBase(void)
+[2026-12-31 10:28:41.724 FTL][LeviLamina] In module: ModAPI
+[2026-12-31 10:28:41.739 FTL][LeviLamina] Couldn't find: CreativeItemEntry::CreativeItemEntry(class CreativeItemRegistry *, class TypedServerNetId<struct CreativeItemNetIdTag, unsigned int, 0> const &, class ItemInstance const &, unsigned int)
+[2026-12-31 10:28:41.739 FTL][LeviLamina] In module: ModAPI
+[2026-12-31 10:28:41.740 FTL][LeviLamina] Couldn't find: static void VanillaItems::registerItems(struct cereal::ReflectionCtx &, class ItemRegistryRef, class BaseGameVersion const &, class Experiments const &)
+[2026-12-31 10:28:41.740 FTL][LeviLamina] In module: ModAPI
+[2026-12-31 10:28:41.746 FTL][LeviLamina] Couldn't find: virtual bool Recipe::itemValidForRecipe(class ItemDescriptor const &, class ItemStack const &) const
+[2026-12-31 10:28:41.746 FTL][LeviLamina] In module: ModAPI
+[2026-12-31 10:28:41.752 FTL][LeviLamina] Couldn't find: void Recipes::init(class ResourcePackManager &, class ExternalRecipeStore &, class BaseGameVersion const &, class Experiments const &)
+[2026-12-31 10:28:41.752 FTL][LeviLamina] In module: ModAPI
+10:28:41.755 IFO [ModAPI]    __  __               _              _____    _____  
+10:28:41.755 IFO [ModAPI]   |  \/  |             | |     /\     |  __ \  |_   _| 
+10:28:41.755 IFO [ModAPI]   | \  / |   ___     __| |    /  \    | |__) |   | |   
+10:28:41.755 IFO [ModAPI]   | |\/| |  / _ \   / _` |   / /\ \   |  ___/    | |   
+10:28:41.755 IFO [ModAPI]   | |  | | | (_) | | (_| |  / ____ \  | |       _| |_  
+10:28:41.755 IFO [ModAPI]   |_|  |_|  \___/   \__,_| /_/    \_\ |_|      |_____| 
+10:28:41.755 IFO [ModAPI]                                                        
+10:28:41.755 IFO [ModAPI]   -------------- Group Mountain Mod API -------------- 
+10:28:41.755 IFO [ModAPI]                                                        
+10:28:41.755 IFO [ModAPI]                 ModAPI v26.51.0+7072081                
+10:28:41.755 IFO [ModAPI]                  Author: GroupMountain                 
+[2026-12-31 10:28:41.755 IFO][LeviLamina] ModAPI loaded
+[2026-12-31 10:28:41.755 IFO][LeviLamina] Loading iListenAttentively v0.18.0
+10:28:41.784 IFO [iListenAttentively]     ___   _          _       
+10:28:41.784 IFO [iListenAttentively]    |_ _| | |        / \      
+10:28:41.784 IFO [iListenAttentively]     | |  | |       / _ \     
+10:28:41.784 IFO [iListenAttentively]     | |  | |___   / ___ \    
+10:28:41.784 IFO [iListenAttentively]    |___| |_____| /_/   \_\   
+10:28:41.784 IFO [iListenAttentively]                              
+10:28:41.784 IFO [iListenAttentively]  iListenAttentively v0.18.0  
+10:28:41.784 IFO [iListenAttentively]     Author: MiracleForest    
+[2026-12-31 10:28:41.784 IFO][LeviLamina] iListenAttentively loaded
+[2026-12-31 10:28:41.784 IFO][LeviLamina] Loading GMEssentials v26.60.2+d99ad28
+[2026-12-31 10:28:41.815 IFO][LeviLamina] GMEssentials loaded
+[2026-12-31 10:28:41.815 IFO][LeviLamina] Loading GMLIB-LegacyRemoteCallApi v1.13.0
+[2026-12-31 10:28:41.816 FTL][LeviLamina] Couldn't find: static class Bedrock::DenseEnumMap<enum MobEffectIds, class std::unique_ptr<class MobEffect, struct std::default_delete<class MobEffect>>, 38> & MobEffect::mMobEffects(void)
+[2026-12-31 10:28:41.816 FTL][LeviLamina] In module: GMLIB-LegacyRemoteCallApi
+[2026-12-31 10:28:41.821 FTL][LeviLamina] Couldn't find: void ItemDescriptor::operator=(class ItemDescriptor const &)
+[2026-12-31 10:28:41.821 FTL][LeviLamina] In module: GMLIB-LegacyRemoteCallApi
+[2026-12-31 10:28:41.825 FTL][LeviLamina] Couldn't find: ItemStackBase::ItemStackBase(void)
+[2026-12-31 10:28:41.825 FTL][LeviLamina] In module: GMLIB-LegacyRemoteCallApi
+[2026-12-31 10:28:41.829 IFO][GMLIB-LRCA] GMLIB-LegacyRemoteCallApi Loaded!
+[2026-12-31 10:28:41.829 IFO][GMLIB-LRCA] Loaded Version: GMLIB-26.51.0+5633bd7 with GMLIB-LegacyRemoteCallApi-1.8.0
+[2026-12-31 10:28:41.829 IFO][GMLIB-LRCA] Author: GroupMountain
+[2026-12-31 10:28:41.829 IFO][GMLIB-LRCA] Repository: https://github.com/GroupMountain/GMLIB-LegacyRemoteCallApi
+[2026-12-31 10:28:41.829 IFO][LeviLamina] GMLIB-LegacyRemoteCallApi loaded
+[2026-12-31 10:28:41.829 IFO][LeviLamina] Loading PLand v0.26.1
+[2026-12-31 10:28:41.854 IFO][PLand] PLand - Open-source project based on AGPL v3 license
+[2026-12-31 10:28:41.854 IFO][PLand] Repository: https://github.com/IceBlcokMC/PLand
+[2026-12-31 10:28:41.854 IFO][PLand] Issues:     https://github.com/IceBlcokMC/PLand/issues
+[2026-12-31 10:28:41.854 IFO][PLand] Copyright (C) 2024-present IceBlcokMC Team and contributors
+[2026-12-31 10:28:41.854 IFO][PLand] Build: v0.26.1 (Branch: HEAD, Commit: 70dfaa1, Variant: headless)
+[2026-12-31 10:28:41.854 IFO][PLand] Loading PLand...
+[2026-12-31 10:28:41.863 IFO][PLand] 已加载 0 位管理员
+[2026-12-31 10:28:41.863 IFO][PLand] 已加载 0 位玩家的个人设置
+[2026-12-31 10:28:41.863 IFO][PLand] 已加载 0 个领地
+[2026-12-31 10:28:41.863 IFO][PLand] 领地默认权限模板加载完成
+[2026-12-31 10:28:41.863 IFO][PLand] 领地空间索引构建完成
+[2026-12-31 10:28:41.863 IFO][PLand] 构建完成，共处理 0 个领地组
+[2026-12-31 10:28:41.863 IFO][LeviLamina] PLand loaded
+[2026-12-31 10:28:41.863 IFO][LeviLamina] Loading legacy-script-engine-nodejs v0.23.4
+[2026-12-31 10:28:41.917 IFO][LeviLamina] legacy-script-engine-nodejs loaded
+[2026-12-31 10:28:41.917 IFO][LeviLamina] Loading PMail v1.1.8
+[2026-12-31 10:28:42.035 IFO][PMail] 邮箱系统插件---加载成功,当前版本：v1.1.8 正式版 作者: Planet工作室-星辰开发组-苏苏
+[2026-12-31 10:28:42.040 IFO][LeviLamina] PMail loaded
+[2026-12-31 10:28:42.040 IFO][LeviLamina] Loading PTitle v2.0.5
+[2026-12-31 10:28:42.115 WRN][PTitle] 当前版本为开发版,若非必要请勿用于生产环境！！！
+[2026-12-31 10:28:42.115 IFO][PTitle] 称号系统插件---加载成功,当前版本: v2.0.5 Beta 25.02.07865 开发版 作者: Planet工作室-星辰开发组-苏苏
+
+[2026-12-31 10:28:42.115 IFO][LeviLamina] PTitle loaded
+[2026-12-31 10:28:42.115 IFO][LeviLamina] Loading legacy-script-engine-quickjs v0.23.4
+[2026-12-31 10:28:42.122 IFO][LeviLamina] legacy-script-engine-quickjs loaded
+[2026-12-31 10:28:42.122 IFO][LeviLamina] Loading Announcements v0.0.0
+[2026-12-31 10:28:42.126 IFO][Announcements] 插件版本: 2.3.0
+[2026-12-31 10:28:42.126 IFO][Announcements] 插件作者: liwai
+[2026-12-31 10:28:42.126 IFO][LeviLamina] Announcements loaded
+[2026-12-31 10:28:42.126 IFO][LeviLamina] Loading BetterSidebar-ll3 v0.2.0
+[2026-12-31 10:28:42.131 IFO][LeviLamina] BetterSidebar-ll3 loaded
+[2026-12-31 10:28:42.131 IFO][LeviLamina] Loading CD v0.0.0
+[2026-12-31 10:28:42.141 IFO][LeviLamina] CD loaded
+[2026-12-31 10:28:42.141 IFO][LeviLamina] Loading CDK v1.3.1
+[2026-12-31 10:28:42.145 IFO][CDK] 已自动为您server.properties添加language=zh_CN
+[2026-12-31 10:28:42.145 IFO][LeviLamina] CDK loaded
+[2026-12-31 10:28:42.145 IFO][LeviLamina] Loading ClearBundle v0.0.1
+[2026-12-31 10:28:42.150 IFO][LeviLamina] ClearBundle loaded
+[2026-12-31 10:28:42.150 IFO][LeviLamina] Loading DeathQuery v0.1.4
+[2026-12-31 10:28:42.156 IFO][LeviLamina] DeathQuery loaded
+[2026-12-31 10:28:42.156 IFO][LeviLamina] Loading DeathRespawnChecker v0.0.0
+[2026-12-31 10:28:42.159 IFO][DeathRespawnChecker] [DeathRespawnChecker] v1.0.0 插件文件已加载
+
+[2026-12-31 10:28:42.159 IFO][LeviLamina] DeathRespawnChecker loaded
+[2026-12-31 10:28:42.159 IFO][LeviLamina] Loading GiveClock v1.2.0
+[2026-12-31 10:28:42.164 IFO][GiveClock] 给钟插件已加载！
+[2026-12-31 10:28:42.164 IFO][GiveClock] 插件开源地址(gitee)：https://gitee.com/xclhove/LiteLoaderPlugins-GiveClock
+[2026-12-31 10:28:42.164 IFO][GiveClock] 插件开源地址(github)：https://github.com/xclhove/LiteLoaderPlugins-GiveClock
+[2026-12-31 10:28:42.164 IFO][LeviLamina] GiveClock loaded
+[2026-12-31 10:28:42.164 IFO][LeviLamina] Loading GwChat v0.0.0
+[2026-12-31 10:28:42.175 IFO][GwChat] 
+=====================================================================
+ 干物社Chat聊天美化 作者:WuHuiZhang6902 官网:www.gwbbs.top
+ 干物社Chat聊天美化插件，部分变量借鉴子沫重构的本社区 GwHeadShow 插件
+=====================================================================
+[2026-12-31 10:28:42.175 IFO][LeviLamina] GwChat loaded
+[2026-12-31 10:28:42.175 IFO][LeviLamina] Loading GwNickName v2.1.0
+[2026-12-31 10:28:42.179 IFO][LeviLamina] GwNickName loaded
+[2026-12-31 10:28:42.179 IFO][LeviLamina] Loading IKBan v2.2.0
+[2026-12-31 10:28:42.186 IFO][LeviLamina] IKBan loaded
+[2026-12-31 10:28:42.186 IFO][LeviLamina] Loading IKBank v3.1.0
+[2026-12-31 10:28:42.192 IFO][LeviLamina] IKBank loaded
+[2026-12-31 10:28:42.192 IFO][LeviLamina] Loading IKDungeon v1.2.0
+[2026-12-31 10:28:42.223 IFO][LeviLamina] IKDungeon loaded
+[2026-12-31 10:28:42.223 IFO][LeviLamina] Loading IKRank v2.1.0
+[2026-12-31 10:28:42.232 IFO][LeviLamina] IKRank loaded
+[2026-12-31 10:28:42.232 IFO][LeviLamina] Loading JoinWelcome v4.0.0
+[2026-12-31 10:28:42.235 IFO][JoinWelcome] [JoinWelcome] 已加载 v4.0.0 (重写版)
+[2026-12-31 10:28:42.235 IFO][LeviLamina] JoinWelcome loaded
+[2026-12-31 10:28:42.235 IFO][LeviLamina] Loading LeaderboardExporter v1.2.4
+[2026-12-31 10:28:42.239 IFO][LeaderboardExporter] [LeaderboardExporter] 已加载 v1.2.4
+[2026-12-31 10:28:42.239 IFO][LeviLamina] LeaderboardExporter loaded
+[2026-12-31 10:28:42.239 IFO][LeviLamina] Loading MoneySystem v1.2.0
+[2026-12-31 10:28:42.254 IFO][MoneySystem] [MoneySystem] v1.2.0 已加载
+[2026-12-31 10:28:42.254 IFO][LeviLamina] MoneySystem loaded
+[2026-12-31 10:28:42.254 IFO][LeviLamina] Loading OnePAPI v1.0.1
+[2026-12-31 10:28:42.259 IFO][LeviLamina] OnePAPI loaded
+[2026-12-31 10:28:42.259 IFO][LeviLamina] Loading OrgRank v1.2.0
+[2026-12-31 10:28:42.263 IFO][LeviLamina] OrgRank loaded
+[2026-12-31 10:28:42.263 IFO][LeviLamina] Loading PLib v1.1.2
+[2026-12-31 10:28:42.276 IFO][PLib] 数据库插件---加载成功,当前版本：v1.1.2 正式版
+
+[2026-12-31 10:28:42.276 IFO][LeviLamina] PLib loaded
+[2026-12-31 10:28:42.276 IFO][LeviLamina] Loading PStop v1.0.8
+[2026-12-31 10:28:42.281 IFO][PStop] 维护系统&补偿系统插件---加载成功,当前版本: v1.0.8 正式版 作者: Planet工作室-星辰开发组-苏苏
+
+[2026-12-31 10:28:42.281 IFO][LeviLamina] PStop loaded
+[2026-12-31 10:28:42.281 IFO][LeviLamina] Loading QC_clean v1.5.4
+[2026-12-31 10:28:42.284 IFO][LeviLamina] QC_clean loaded
+[2026-12-31 10:28:42.284 IFO][LeviLamina] Loading SakuSign v0.0.8
+[2026-12-31 10:28:42.288 IFO][LeviLamina] SakuSign loaded
+[2026-12-31 10:28:42.288 IFO][LeviLamina] Loading ShoppingMall v3.6.5
+[2026-12-31 10:28:42.318 IFO][LeviLamina] ShoppingMall loaded
+[2026-12-31 10:28:42.318 IFO][LeviLamina] Loading Status v1.1.0
+[2026-12-31 10:28:42.322 IFO][LeviLamina] Status loaded
+[2026-12-31 10:28:42.322 IFO][LeviLamina] Loading TeleportMaster v1.0.3
+[2026-12-31 10:28:42.330 IFO][TeleportMaster] [TeleportMaster] 已加载, 版本: 1.0.3
+[2026-12-31 10:28:42.330 IFO][LeviLamina] TeleportMaster loaded
+[2026-12-31 10:28:42.330 IFO][LeviLamina] Loading TeleportToOffline v0.0.0
+[2026-12-31 10:28:42.333 IFO][TeleportToOffline] [TeleportToOffline] 插件脚本已加载 v1.2.2
+
+[2026-12-31 10:28:42.333 IFO][LeviLamina] TeleportToOffline loaded
+[2026-12-31 10:28:42.333 IFO][LeviLamina] Loading UniteBan v1.0.0
+[2026-12-31 10:28:42.336 IFO][LeviLamina] UniteBan loaded
+[2026-12-31 10:28:42.336 IFO][LeviLamina] Loading WnBagBackup v1.1.1
+[2026-12-31 10:28:42.350 IFO][LeviLamina] WnBagBackup loaded
+[2026-12-31 10:28:42.350 IFO][LeviLamina] Loading XingMuYeS3 v0.1.0
+[2026-12-31 10:28:42.369 IFO][LeviLamina] XingMuYeS3 loaded
+[2026-12-31 10:28:42.369 IFO][LeviLamina] Loading XpOrbOptimize v0.0.1
+[2026-12-31 10:28:42.372 IFO][LeviLamina] XpOrbOptimize loaded
+[2026-12-31 10:28:42.372 IFO][LeviLamina] Loading admincd v1.3.1
+[2026-12-31 10:28:42.375 IFO][LeviLamina] admincd loaded
+[2026-12-31 10:28:42.375 IFO][LeviLamina] Loading mutitake v0.0.0
+[2026-12-31 10:28:42.380 IFO][mutitake] 范围拾取插件 mutitake.js 已加载
+
+[2026-12-31 10:28:42.380 IFO][LeviLamina] mutitake loaded
+[2026-12-31 10:28:42.380 IFO][LeviLamina] Loading orgEX v1.3.1
+[2026-12-31 10:28:42.387 IFO][orgEX] 已载入配置文件
+[2026-12-31 10:28:42.388 IFO][orgEX] 连接数据库...
+[2026-12-31 10:28:42.388 IFO][orgEX] 连接数据库成功
+[2026-12-31 10:28:42.388 IFO][orgEX] 注册指令
+[2026-12-31 10:28:42.389 IFO][LeviLamina] orgEX loaded
+[2026-12-31 10:28:42.389 IFO][LeviLamina] Loading sparkbridge2 v2.6.0
+[2026-12-31 10:28:42.584 IFO][LeviLamina] sparkbridge2 loaded
+[2026-12-31 10:28:42.585 IFO][LeviLamina] 50 mod(s) loaded
+[2026-12-31 10:28:42.594 IFO][LeviLamina] Configured 2 STUN server(s) for NetherNet.
+[2026-12-31 10:28:42.598 IFO][Server] setting up server logging...
+[2026-12-31 10:28:42.599 IFO][Server] Starting Server
+[2026-12-31 10:28:42.599 IFO][Server] Version: 1.26.60.6(ProtocolVersion 2225) with LeviLamina-26.60.14
+[2026-12-31 10:28:42.599 IFO][Server] Session ID: 43163451-417a-4293-8fb7-7d32dcc87c48
+[2026-12-31 10:28:42.599 IFO][Server] Build ID: 52886189
+[2026-12-31 10:28:42.599 IFO][Server] Branch: r/26_u6
+[2026-12-31 10:28:42.599 IFO][Server] Commit ID: 41512d4dd85848ccc1661436a414f90f617bb630
+[2026-12-31 10:28:42.599 IFO][Server] Configuration: Publish
+[server.properties 配置转储已省略；online-mode=false；其余字段不在此重复]
+[2026-12-31 10:28:42.599 IFO][Server] Level Name: XMY-S3-R24
+[2026-12-31 10:28:42.599 IFO][Server] Profiler config ('bootstrap.json') load result: success=1, errorMessage=(null)
+[2026-12-31 10:28:42.605 IFO][Server] No CDN config file found at: cdn_config.json for dedicated server
+[2026-12-31 10:28:42.605 IFO][Server] Game mode: 0 Survival
+[2026-12-31 10:28:42.605 IFO][Server] Difficulty: 3 HARD
+[2026-12-31 10:28:42.606 IFO][Server] Content logging to console is enabled.
+[2026-12-31 10:28:42.607 IFO][Server] 
+[2026-12-31 10:28:42.607 IFO][Server] 
+[2026-12-31 10:28:42.607 IFO][Server] #####################################################
+[2026-12-31 10:28:42.607 IFO][Server] #                                                   #
+[2026-12-31 10:28:42.607 IFO][Server] #               LOADING VANILLA WORLD               #
+[2026-12-31 10:28:42.607 IFO][Server] #                                                   #
+[2026-12-31 10:28:42.607 IFO][Server] #####################################################
+[2026-12-31 10:28:42.850 IFO][Server] Content logging to disk is enabled. Writing log to: C:/Users/Administrator/AppData/Roaming/Minecraft Bedrock Server/logs/ContentLog2026-12-31_10-28-42.txt
+[2026-12-31 10:28:43.287 IFO][Server] Accepting clients on 0.0.0.0:29132
+[2026-12-31 10:28:43.387 IFO][Server] Pack Stack - [00] pack.name (id: 40d18d86-f454-4361-bbcf-b118274dec17, version: 1.2.2) @ worlds/XMY-S3-R24/behavior_packs/BetterOnBedrockLegacy_BP
+[2026-12-31 10:28:43.387 IFO][Server] Pack Stack - [01] 动漫忍术（行为包） (id: 82b42661-49d0-4238-b6dc-930ca0ad34e8, version: 1.0.10) @ worlds/XMY-S3-R24/behavior_packs/AnimeNinjutsu_BP
+[2026-12-31 10:28:43.387 IFO][Server] Pack Stack - [02] pack.name (id: 0c4ea72c-8a89-44e3-bb09-6fafb58e53cd, version: 1.0.3) @ worlds/XMY-S3-R24/behavior_packs/Backpacks_BP
+[2026-12-31 10:28:43.387 IFO][Server] Pack Stack - [03] pack.name (id: d5de6bb3-8857-47a1-9375-b239c0f95ad3, version: 1.1.26) @ worlds/XMY-S3-R24/behavior_packs/CropsFarms_BP
+[2026-12-31 10:28:43.387 IFO][Server] Pack Stack - [04] pack.name (id: c4155428-5127-4889-8dc9-5a176d48212a, version: 1.0.4) @ worlds/XMY-S3-R24/behavior_packs/HouseBuilder_BP
+[2026-12-31 10:28:43.387 IFO][Server] Pack Stack - [05] pack.name (id: 08beb2ae-47b1-4b65-ad97-26511c0e6cbc, version: 1.0.48) @ worlds/XMY-S3-R24/behavior_packs/Furniture_BP
+[2026-12-31 10:28:43.387 IFO][Server] Pack Stack - [06] pack.name (id: 265f373a-7abb-4d8e-989f-6a32b189aea6, version: 15.0.2) @ worlds/XMY-S3-R24/behavior_packs/FarmersDelight_BP
+[2026-12-31 10:28:43.387 IFO][Server] Pack Stack - [07] [菠萝汉化]饮酒作乐V1.1.7 (id: ae5fbdca-6c13-4059-94e6-a63c1458efb0, version: 1.1.7) @ worlds/XMY-S3-R24/behavior_packs/DrinkAndMerry_BP
+[2026-12-31 10:28:43.387 IFO][Server] Pack Stack - [08] pack.name (id: e5e724b6-b933-47a6-bb3c-1f3319884987, version: 1.8.3) @ worlds/XMY-S3-R24/behavior_packs/EndsDelight_BP
+[2026-12-31 10:28:43.387 IFO][Server] Pack Stack - [09] pack.name (id: 76a27522-58d3-4f81-8fb7-7151f0a1b9b1, version: 1.8.3) @ worlds/XMY-S3-R24/behavior_packs/NethersDelight_BP
+[2026-12-31 10:28:43.763 WRN][Server] [Scripting] Farmer's Delight Add-on: Do you have the creator settings activated? if you find any error let me know on my discord: Pupy200mine#5915. I spent a long time perfecting the addon :)
+[2026-12-31 10:28:45.882 IFO][Server] Signed in to signaling service successfully
+[2026-12-31 10:28:46.640 WRN][Server] [Blocks] World with over 65536 block permutations may degrade performance. Current world has 70690 permutations.
+[2026-12-31 10:28:47.032 WRN][Server] [Item] worlds/XMY-S3-R24/behavior_packs/DrinkAndMerry_BP/item_catalog/crafting_item_catalog.json | The item brewinandchewin:mead was created with the group set to 'minecraft:itemGroup.name.strongDrinks', but is now being set to 'brewinandchewin:itemGroup.name.strongDrinks'
+[2026-12-31 10:28:47.033 WRN][Server] [Item] worlds/XMY-S3-R24/behavior_packs/DrinkAndMerry_BP/item_catalog/crafting_item_catalog.json | The item brewinandchewin:red_rum was created with the group set to 'minecraft:itemGroup.name.strongDrinks', but is now being set to 'brewinandchewin:itemGroup.name.strongDrinks'
+[2026-12-31 10:28:47.033 WRN][Server] [Item] worlds/XMY-S3-R24/behavior_packs/DrinkAndMerry_BP/item_catalog/crafting_item_catalog.json | The item brewinandchewin:rice_wine was created with the group set to 'minecraft:itemGroup.name.strongDrinks', but is now being set to 'brewinandchewin:itemGroup.name.strongDrinks'
+[2026-12-31 10:28:47.033 WRN][Server] [Item] worlds/XMY-S3-R24/behavior_packs/DrinkAndMerry_BP/item_catalog/crafting_item_catalog.json | The item brewinandchewin:saccharine_rum was created with the group set to 'minecraft:itemGroup.name.strongDrinks', but is now being set to 'brewinandchewin:itemGroup.name.strongDrinks'
+[2026-12-31 10:28:47.033 WRN][Server] [Item] worlds/XMY-S3-R24/behavior_packs/DrinkAndMerry_BP/item_catalog/crafting_item_catalog.json | The item brewinandchewin:salty_folly was created with the group set to 'minecraft:itemGroup.name.strongDrinks', but is now being set to 'brewinandchewin:itemGroup.name.strongDrinks'
+[2026-12-31 10:28:47.166 IFO][Server] Server started in (5.5s)! For help, type "help" or "?"
+[2026-12-31 10:28:47.166 IFO][Server] ================ TELEMETRY MESSAGE ===================
+[2026-12-31 10:28:47.166 IFO][Server] Server Telemetry is currently not enabled. 
+[2026-12-31 10:28:47.166 IFO][Server] Enabling this telemetry helps us improve the game.
+[2026-12-31 10:28:47.166 IFO][Server] To enable this feature, add the line 'emit-server-telemetry=true'
+[2026-12-31 10:28:47.166 IFO][Server] to the server.properties file in the handheld/src-server directory
+[2026-12-31 10:28:47.166 IFO][Server] ======================================================
+[2026-12-31 10:28:47.211 WRN][Server] [Scripting] End´s Delight Add-on: Initialized
+[2026-12-31 10:28:47.221 WRN][Server] [Scripting] Nether´s Delight Add-on: Initialized
+[2026-12-31 10:28:47.223 WRN][Server] [Scripting] Custom Command alias [version] already in use. Required to use full name [xp_furniture:version].
+[2026-12-31 10:28:47.223 WRN][Server] [Scripting] Component 'farmersdelight:rotation' was not registered in script but used on a block
+[2026-12-31 10:28:48.011 ERR][CrashLogger] Couldn't Create CrashLogger Daemon Process
+[2026-12-31 10:28:48.011 ERR][CrashLogger] C++ Exception: std::system_error, from <LeviLamina>:
+[2026-12-31 10:28:48.011 ERR][CrashLogger] [0x00000002:system] The system cannot find the file specified.
+[2026-12-31 10:28:48.011 IFO][CrashLogger] CrashLogger enabled successfully
+[2026-12-31 10:28:48.011 IFO][LeviLamina] Enabling mods...
+[2026-12-31 10:28:48.011 IFO][LeviLamina] Enabling FastMiner v0.21.1
+[2026-12-31 10:28:48.013 IFO][LeviLamina] Enabling GMLIB v26.60.0+0c3a3c1
+[2026-12-31 10:28:48.014 IFO][LeviLamina] Enabling LegacyMoney v0.23.0
+[2026-12-31 10:28:48.014 IFO][LeviLamina] Enabling LegacyRemoteCall v0.23.0
+[2026-12-31 10:28:48.014 IFO][LeviLamina] Enabling LK-Stats v0.13.1+6b49182.20261125T065121Z
+[2026-12-31 10:28:48.063 IFO][LK-Stats] 插件加载成功
+[2026-12-31 10:28:48.063 IFO][LeviLamina] Enabling LeviOptimize v0.18.0
+[2026-12-31 10:28:48.063 IFO][LeviLamina] Enabling ModAPI v26.51.0+7072081
+[2026-12-31 10:28:48.063 IFO][LeviLamina] Enabling iListenAttentively v0.18.0
+[2026-12-31 10:28:48.063 IFO][LeviLamina] Enabling GMEssentials v26.60.2+d99ad28
+[2026-12-31 10:28:48.067 IFO][LeviLamina] Enabling GMLIB-LegacyRemoteCallApi v1.13.0
+[2026-12-31 10:28:48.067 IFO][LeviLamina] Enabling PLand v0.26.1
+[2026-12-31 10:28:48.151 IFO][LeviLamina] Enabling legacy-script-engine-nodejs v0.23.4
+[2026-12-31 10:28:48.154 IFO][LeviLamina] Enabling PMail v1.1.8
+[2026-12-31 10:28:48.154 IFO][LeviLamina] Enabling PTitle v2.0.5
+[2026-12-31 10:28:48.154 IFO][LeviLamina] Enabling legacy-script-engine-quickjs v0.23.4
+[2026-12-31 10:28:48.154 IFO][LeviLamina] Enabling Announcements v0.0.0
+[2026-12-31 10:28:48.154 IFO][LeviLamina] Enabling BetterSidebar-ll3 v0.2.0
+[2026-12-31 10:28:48.154 IFO][LeviLamina] Enabling CD v0.0.0
+[2026-12-31 10:28:48.154 IFO][LeviLamina] Enabling CDK v1.3.1
+[2026-12-31 10:28:48.154 IFO][LeviLamina] Enabling ClearBundle v0.0.1
+[2026-12-31 10:28:48.154 IFO][LeviLamina] Enabling DeathQuery v0.1.4
+[2026-12-31 10:28:48.154 IFO][LeviLamina] Enabling DeathRespawnChecker v0.0.0
+[2026-12-31 10:28:48.154 IFO][LeviLamina] Enabling GiveClock v1.2.0
+[2026-12-31 10:28:48.154 IFO][LeviLamina] Enabling GwChat v0.0.0
+[2026-12-31 10:28:48.154 IFO][LeviLamina] Enabling GwNickName v2.1.0
+[2026-12-31 10:28:48.155 IFO][LeviLamina] Enabling IKBan v2.2.0
+[2026-12-31 10:28:48.155 IFO][LeviLamina] Enabling IKBank v3.1.0
+[2026-12-31 10:28:48.155 IFO][LeviLamina] Enabling IKDungeon v1.2.0
+[2026-12-31 10:28:48.155 IFO][LeviLamina] Enabling IKRank v2.1.0
+[2026-12-31 10:28:48.155 IFO][LeviLamina] Enabling JoinWelcome v4.0.0
+[2026-12-31 10:28:48.155 IFO][LeviLamina] Enabling LeaderboardExporter v1.2.4
+[2026-12-31 10:28:48.155 IFO][LeviLamina] Enabling MoneySystem v1.2.0
+[2026-12-31 10:28:48.155 IFO][LeviLamina] Enabling OnePAPI v1.0.1
+[2026-12-31 10:28:48.155 IFO][LeviLamina] Enabling OrgRank v1.2.0
+[2026-12-31 10:28:48.155 IFO][LeviLamina] Enabling PLib v1.1.2
+[2026-12-31 10:28:48.155 IFO][LeviLamina] Enabling PStop v1.0.8
+[2026-12-31 10:28:48.155 IFO][LeviLamina] Enabling QC_clean v1.5.4
+[2026-12-31 10:28:48.155 IFO][LeviLamina] Enabling SakuSign v0.0.8
+[2026-12-31 10:28:48.155 IFO][LeviLamina] Enabling ShoppingMall v3.6.5
+[2026-12-31 10:28:48.155 IFO][LeviLamina] Enabling Status v1.1.0
+[2026-12-31 10:28:48.155 IFO][LeviLamina] Enabling TeleportMaster v1.0.3
+[2026-12-31 10:28:48.155 IFO][LeviLamina] Enabling TeleportToOffline v0.0.0
+[2026-12-31 10:28:48.155 IFO][LeviLamina] Enabling UniteBan v1.0.0
+[2026-12-31 10:28:48.155 IFO][LeviLamina] Enabling WnBagBackup v1.1.1
+[2026-12-31 10:28:48.155 IFO][LeviLamina] Enabling XingMuYeS3 v0.1.0
+[2026-12-31 10:28:48.155 IFO][LeviLamina] Enabling XpOrbOptimize v0.0.1
+[2026-12-31 10:28:48.155 IFO][LeviLamina] Enabling admincd v1.3.1
+[2026-12-31 10:28:48.155 IFO][LeviLamina] Enabling mutitake v0.0.0
+[2026-12-31 10:28:48.155 IFO][LeviLamina] Enabling orgEX v1.3.1
+[2026-12-31 10:28:48.155 IFO][LeviLamina] Enabling sparkbridge2 v2.6.0
+[2026-12-31 10:28:48.155 IFO][LeviLamina] 50 mod(s) enabled in (0.1s)
+[2026-12-31 10:28:49.279 IFO][PTitle] <Null>
+
+[2026-12-31 10:28:49.280 WRN][BetterSidebar-ll3] [底部信息栏] 加载完成! v 0.2.0
+[2026-12-31 10:28:49.280 IFO][DeathRespawnChecker] [DeathRespawnChecker] v1.0.0 正在加载...
+
+[2026-12-31 10:28:49.281 IFO][DeathRespawnChecker] [DeathRespawnChecker] 配置文件加载完成
+
+[2026-12-31 10:28:49.281 IFO][DeathRespawnChecker] [DeathRespawnChecker] 命令注册成功
+
+[2026-12-31 10:28:49.281 IFO][DeathRespawnChecker] [DeathRespawnChecker] 插件加载完成
+
+[2026-12-31 10:28:49.286 IFO][IKBan] IKBan v2.2.0 已加载
+[2026-12-31 10:28:49.287 IFO][IKBANK] ==========================================
+[2026-12-31 10:28:49.287 IFO][IKBANK]   ___  _  __  ____                  _    
+[2026-12-31 10:28:49.287 IFO][IKBANK]  |_ _|| |/ / | __ )   __ _  _ __   | | __
+[2026-12-31 10:28:49.287 IFO][IKBANK]   | | | ' /  |  _ \  / _` || '_ \  | |/ /
+[2026-12-31 10:28:49.287 IFO][IKBANK]   | | | . \  | |_) || (_| || | | | |   < 
+[2026-12-31 10:28:49.287 IFO][IKBANK]  |___||_|\_\ |____/  \__,_||_| |_| |_|\_\
+[2026-12-31 10:28:49.287 IFO][IKBANK] ==========================================
+[2026-12-31 10:28:49.287 IFO][IKBANK] [IKBank] 插件核心已加载 - v3.1.0
+[2026-12-31 10:28:49.287 IFO][IKBANK] [IKBank] 作者: I IKUN2004 | IK系列插件
+[2026-12-31 10:28:49.287 IFO][IKBANK] [IKBank] 正在监听经济系统...
+[2026-12-31 10:28:49.287 IFO][OrgRank] 公会排行榜插件已加载
+[2026-12-31 10:28:49.287 IFO][OrgRank] 已加载自定义配置
+[2026-12-31 10:28:49.289 IFO][QC_clean] >> QC_clean 配置文件已加载 <<
+[2026-12-31 10:28:49.289 IFO][QC_clean] 周期清理启用状态：true
+[2026-12-31 10:28:49.289 IFO][QC_clean] 玩家清理启用状态：true
+[2026-12-31 10:28:49.289 IFO][QC_clean] 自动清理启用状态：true
+[2026-12-31 10:28:49.289 IFO][Status] Status Panel API 服务启动中.....
+[2026-12-31 10:28:49.291 IFO][Status] ===== Status Panel  API Config=====
+[2026-12-31 10:28:49.291 IFO][Status] API Port: 8000
+[2026-12-31 10:28:49.291 IFO][Status] Web Interface: http://localhost:8001/
+[2026-12-31 10:28:49.291 IFO][Status] 游戏数据刷新: 3s
+[2026-12-31 10:28:49.291 IFO][Status] ===============================
+[2026-12-31 10:28:49.291 IFO][Status] Status Panel API available at port 8080
+[2026-12-31 10:28:49.291 IFO][UniteBan] [UniteBan] 当前主域名：https://uniteban.megastudio.cn
+[2026-12-31 10:28:49.291 IFO][UniteBan] [UniteBan] 当前备用域名：https://sp.uniteban.megastudio.cn
+[2026-12-31 10:28:49.291 IFO][UniteBan] [UniteBan] 申诉地址：https://uniteban.megastudio.cn/appeal
+[2026-12-31 10:28:49.291 IFO][UniteBan] [UniteBan] ⚠️ 未检测到 UniteBan Token
+[2026-12-31 10:28:49.291 IFO][UniteBan] [UniteBan] 上传封禁功能将不可用，请使用指令设置：
+[2026-12-31 10:28:49.291 IFO][UniteBan] [UniteBan]    /ubtoken <你的API Token>
+[2026-12-31 10:28:49.291 IFO][UniteBan] [UniteBan] 已注册封禁指令：/uniteban <玩家名> <原因> （别名：/ub）
+[2026-12-31 10:28:49.291 IFO][UniteBan] [UniteBan] 已注册设置 Token 指令：/ubtoken <token>
+[2026-12-31 10:28:49.291 IFO][UniteBan] [UniteBan] 未配置 token，无法自动获取 server_id；封禁查询仍可使用，上传封禁将不可用
+[2026-12-31 10:28:49.291 IFO][UniteBan] [UniteBan] 插件 Token 验证失败；自动拦截仍可用，上传封禁请检查 Token 配置
+[2026-12-31 10:28:49.595 IFO][PLib] 网络连接成功 当前已是最新版本
+[2026-12-31 10:28:49.595 ERR][Status] Status Panel API 服务异常退出请检查状态
+[2026-12-31 10:28:50.195 IFO][ShoppingMall]   ——————————————————————————————�
