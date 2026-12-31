@@ -100,3 +100,12 @@ for _, name in sorted(removed):
         raise ValueError(name)
     s = s.replace(token, "    /** @deprecated Unavailable in XMY B1. Throws on use. */\n" + token)
 write(decl, s)
+
+# The upstream modpacker falls back to 0.0.0 for a detached shallow checkout.
+version = "1.13.0+xmy.b1"
+manifest["version"] = version
+write("manifest.json", json.dumps(manifest, indent=4)+"\n")
+header = read("src/Global.h").replace("LIB_VERSION_MINOR    8","LIB_VERSION_MINOR    13")
+write("src/Global.h",header)
+write("src/Entry.cpp",read("src/Entry.cpp").replace("LegacyRemoteCallApi Loaded!", "LegacyRemoteCallApi Loaded! [XMY B1]"))
+print("B1 metadata ready:",version)
