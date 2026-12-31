@@ -72,3 +72,31 @@ tooth["version"] = "1.13.0-xmy.b1"
 for name, data in [("manifest.json",manifest),("tooth.json",tooth)]:
     write(name, json.dumps(data,indent=4)+"\n")
 print("Patch checks passed")
+
+# LL 26.60.14 supplies ItemInstance() and no longer declares the copy ctor.
+cut("src/McDefinitions.cpp", [(3,10)])
+compat = "src/CompatibilityApi.cpp"
+s = read(compat)
+start = s.index("            std::vector<Recipes::Type> types;")
+end = s.index("            auto tmp", start)
+s = s[:start] + """            // RecipeIngredient owns a descriptor. Never move or copy its storage.
+            std::vector<Recipes::Type> types(ingredients.size());
+            for (size_t i = 0; i < ingredients.size(); ++i) {
+                auto& type = types[i];
+                auto& ingredient = type.mIngredient.get();
+                static_cast<ItemDescriptor&>(ingredient) = ItemDescriptor(ingredients[i], 0);
+                ingredient.mStackSize = 1;
+                type.mItem = const_cast<Item*>(ingredient.getItem());
+                type.mBlock = ingredient.getBlock();
+                type.mC = static_cast<char>('A' + i);
+            }
+""" + s[end:]
+write(compat, '#include "Global.h"\n#include <mc/world/item/Item.h>\n' + s.split("\n",1)[1])
+decl = "lib/GMLIB_API-JS.d.ts"
+s = read(decl)
+for _, name in sorted(removed):
+    token = "    static " + name + "("
+    if s.count(token) != 1:
+        raise ValueError(name)
+    s = s.replace(token, "    /** @deprecated Unavailable in XMY B1. Throws on use. */\n" + token)
+write(decl, s)

@@ -28,11 +28,14 @@ jobs:
           python src/r39/prepare.py lrca
           if ($LASTEXITCODE) { exit 1 }
           node --check lrca/lib/GMLIB_API-JS.js
+          if ($LASTEXITCODE) { exit 1 }
+          node src/r39/wrapper.test.cjs lrca
       - uses: xmake-io/github-action-setup-xmake@3a1a5dddfc7fa625d9a698738334bf55655a861a
       - uses: ZhongRuoyu/setup-llvm@eea6238baf53d41c1615923680d7a738da584318
         with:
           llvm-version: 22
-      - uses: actions/cache@caa296126883cff596d87d8935842f9db880ef25
+      - id: sdkcache
+        uses: actions/cache/restore@caa296126883cff596d87d8935842f9db880ef25
         with:
           path: ~/AppData/Local/.xmake/packages
           key: r39-windows-ll266014-v1
@@ -41,7 +44,12 @@ jobs:
         run: |
           clang-cl --version
           xmake repo -u
-          xmake f -a x64 -m release -p windows -v -y
+          xmake f -a x64 -m release -p windows -y
+      - uses: actions/cache/save@caa296126883cff596d87d8935842f9db880ef25
+        if: steps.sdkcache.outputs.cache-hit != 'true'
+        with:
+          path: ~/AppData/Local/.xmake/packages
+          key: r39-windows-ll266014-v1
       - name: Build
         working-directory: lrca
         run: xmake -w -v -y -j 3
